@@ -1,0 +1,11 @@
+# macOS metadata
+.DS_Store
+
+# Local Pi skill links
+/.pi/skills/
+
+# Local dependencies and environment files
+node_modules/
+.env
+.env.*
+!.env.example
